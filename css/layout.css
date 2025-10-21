@@ -25,3 +25,10 @@
 .hero {margin-block-start: 16px; margin-block-end: 24px; display: block; text-align: center;}
 
 .hero img {width: 100%; height: auto; display: block; border-radius: 8px;}
+
+/* === Entrega IV — Foco no menu === */
+nav a:focus,
+nav a:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
