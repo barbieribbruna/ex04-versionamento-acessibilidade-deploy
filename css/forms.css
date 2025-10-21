@@ -24,3 +24,15 @@ label:has(input[type="checkbox"]) {display: flex; align-items: center; gap: 8px;
 #status.is-error { color: #b91c1c; }
 #status.is-ok    { color: #166534; }
 
+/* === Entrega Ex04 — Formulários acessíveis === */
+label {
+  font-weight: 600;
+}
+input:focus,
+textarea:focus {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+
